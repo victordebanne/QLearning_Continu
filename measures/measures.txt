@@ -1,0 +1,127 @@
+1.
+
+nb epoch =  10
+success ratio =  0.8
+nb epoch =  20
+success ratio =  0.74
+nb epoch =  30
+success ratio =  0.88
+nb epoch =  40
+success ratio =  0.94
+nb epoch =  50
+success ratio =  1.0
+nb epoch =  60
+success ratio =  1.0
+nb epoch =  70
+success ratio =  1.0
+nb epoch =  80
+success ratio =  1.0
+nb epoch =  90
+success ratio =  1.0
+nb epoch =  100
+success ratio =  1.0
+
+2. 
+
+nb epoch =  10
+success ratio =  0.28
+nb epoch =  20
+success ratio =  0.92
+nb epoch =  30
+success ratio =  0.64
+nb epoch =  40
+success ratio =  0.98
+nb epoch =  50
+success ratio =  1.0
+nb epoch =  60
+success ratio =  1.0
+nb epoch =  70
+success ratio =  1.0
+nb epoch =  80
+success ratio =  1.0
+nb epoch =  90
+success ratio =  0.96
+nb epoch =  100
+success ratio =  0.94
+
+3.
+
+nb epoch =  10
+success ratio =  0.36
+nb epoch =  20
+success ratio =  0.78
+nb epoch =  30
+success ratio =  0.94
+nb epoch =  40
+success ratio =  0.96
+nb epoch =  50
+success ratio =  0.92
+nb epoch =  60
+success ratio =  0.94
+nb epoch =  70
+success ratio =  0.96
+nb epoch =  80
+success ratio =  0.98
+nb epoch =  90
+success ratio =  1.0
+nb epoch =  100
+success ratio =  1.0
+
+4. 
+
+nb epoch =  10
+success ratio =  0.74
+nb epoch =  20
+success ratio =  1.0
+nb epoch =  30
+success ratio =  0.94
+nb epoch =  40
+success ratio =  0.94
+nb epoch =  50
+success ratio =  0.98
+nb epoch =  60
+success ratio =  0.98
+nb epoch =  70
+success ratio =  0.98
+nb epoch =  80
+success ratio =  0.98
+nb epoch =  90
+success ratio =  0.96
+nb epoch =  100
+success ratio =  0.98
+
+5. 
+
+nb epoch =  10
+success ratio =  0.68
+nb epoch =  20
+success ratio =  0.58
+nb epoch =  30
+success ratio =  0.9
+nb epoch =  40
+success ratio =  0.96
+nb epoch =  50
+success ratio =  0.98
+nb epoch =  60
+success ratio =  1.0
+nb epoch =  70
+success ratio =  1.0
+nb epoch =  80
+success ratio =  1.0
+nb epoch =  90
+success ratio =  1.0
+nb epoch =  100
+success ratio =  1.0
+
+0. 
+
+nb epoch =  0
+success ratio =  0.06
+nb epoch =  0
+success ratio =  0.04
+nb epoch =  0
+success ratio =  0.02
+nb epoch =  0
+success ratio =  0.02
+nb epoch =  0
+success ratio =  0.02

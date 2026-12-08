@@ -1,0 +1,2 @@
+prototypes regroupe les programmes ayant servis à élaborer le package. 
+Il témoigne des premières expérimentations puis de la généralisation de l'idée
